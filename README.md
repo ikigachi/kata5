@@ -177,4 +177,6 @@ docker compose -f load-balancer/compose.yaml down
 
 ## Explanatory video
 
-Video link pending. The demo will cover the routing configuration, the initial distribution, and the removal and addition of a replica with NGINX running. Maximum duration is seven minutes.
+<a href="https://youtu.be/f8_ZYqRtuII"><img src="https://i.ytimg.com/vi/f8_ZYqRtuII/maxresdefault.jpg" alt="Kata 5 · Dynamic Load Balancing video" width="480"></a>
+
+[Watch the explanatory video on YouTube](https://youtu.be/f8_ZYqRtuII).
