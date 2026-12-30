@@ -5,7 +5,7 @@ Query two routes and watch requests reach different replicas as the available no
 
 <p align="center">
   <img alt="Java 25" src="https://img.shields.io/badge/Java-25-F89820?style=flat-square">
-  <img alt="Maven build" src="https://img.shields.io/badge/Maven-build-C71A36?style=flat-square">
+  <img alt="Maven 3.9.16" src="https://img.shields.io/badge/Maven-3.9.16-C71A36?style=flat-square">
   <img alt="Javalin 7.2.4" src="https://img.shields.io/badge/Javalin-7.2.4-1769AA?style=flat-square">
   <img alt="Gson 2.14.0" src="https://img.shields.io/badge/Gson-2.14.0-6A4BC6?style=flat-square">
   <img alt="NGINX 1.30.6" src="https://img.shields.io/badge/NGINX-1.30.6-009639?style=flat-square">
@@ -49,12 +49,13 @@ The Java client keeps querying the same two URLs while a replica is stopped and 
 
 ## Build and run
 
-Start Docker Desktop. In a terminal with `java`, `mvn`, and `docker` on `PATH`, clone and build the project:
+Start Docker Desktop and open a terminal with `java`, `mvn` and `docker` on `PATH`. Check that Apache Maven 3.9.16 is using JDK 25 or later before building both modules.
 
 ```bash
 git clone https://github.com/ikigachi/kata5.git
 cd kata5
 git switch master
+mvn --version
 mvn -f movie-service/pom.xml package
 mvn -f movie-client/pom.xml package
 ```
